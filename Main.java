@@ -34,7 +34,7 @@ public class Main {
                     if (count == 10) {
                         System.out.println("Inventory is full (10 products).");
                     } else if (price <= 0 || quantity < 0) {
-                        System.out.println("Error: price cannot be negative and quantity must be above 0 .");
+                        System.out.println("Error: price must be above 0 and quantity cannot be negative.");
                     } else {
                         products[count] = new Product(name, price, quantity);
                         count++;

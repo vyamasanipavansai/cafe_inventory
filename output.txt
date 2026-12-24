@@ -38,7 +38,7 @@ Choose: 1
 Name: Chips
 Price: -5
 Quantity: 0
-Error: price cannot be negative and quantity must be above 0 .
+Error: price must be above 0 and quantity cannot be negative.
 
 --- Campus Cafe Inventory ---
 1. Add product
